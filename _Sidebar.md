@@ -1,6 +1,6 @@
 Sumário
-1. [Home](https://github.com/yuryalencar/PampatecManager/wiki#todo)
-2. [@TODO](https://github.com/yuryalencar/YTL/wiki/Roadmap)
+1. [Home](https://github.com/yuryalencar/PampatecManager/wiki)
+2. [@TODO](https://github.com/yuryalencar/PampatecManager/wiki))
 
 Contatos:
 * Elder Rodrigues: _eldermr@gmail.com_
