@@ -1,5 +1,5 @@
 Sumário
-1. [Home](https://github.com/yuryalencar/PampatecManager/wiki)
+1. [Página Inicial](https://github.com/yuryalencar/PampatecManager/wiki)
 2. [Níveis de Acesso](https://github.com/yuryalencar/PampatecManager/wiki)
 3. [_Users Stories_](https://github.com/yuryalencar/PampatecManager/wiki)
    - [Processos Elementares de Negócio](https://github.com/yuryalencar/PampatecManager/wiki)
