@@ -3,12 +3,13 @@
 
 **Gerente do Pampatec**:
 * Cadastrar Avaliadores
+* Cadastrar e Editar critérios de Avaliação
 * Visualizar dados de todos os empreendedores
 * Visualizar dados de todos os avaliadores
 * Visualizar e comentar todos os planos de negócios submetidos
+* Visualizar exclusão de um plano de negócio (Funcionalidade estará vinculada com a validade do plano de negócio)
 * Excluir empreendedores 
 * Excluir avaliadores
-* Visualizar exclusão de um plano de negócio (Funcionalidade estará vinculada com a validade do plano de negócio)
 
 **Empreendedor:**
 * Criar sua conta
